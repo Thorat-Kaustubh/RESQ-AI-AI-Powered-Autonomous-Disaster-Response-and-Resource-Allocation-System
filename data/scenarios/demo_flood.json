@@ -1,0 +1,152 @@
+{
+  "scenario_info": {
+    "name": "Simulated Urban Flood Emergency",
+    "disaster_type": "Flood",
+    "description": "Monsoon flash flooding affecting coastal urban district with 5 major impact zones.",
+    "created_at": "2026-11-26"
+  },
+  "zones": {
+    "Zone A": {
+      "name": "Zone A",
+      "lat": 13.0850,
+      "lon": 80.2650,
+      "water_level": 4.2,
+      "people_affected": 500,
+      "people_trapped": 85,
+      "infrastructure_damage": 0.85,
+      "accessibility": 0.15,
+      "medical_emergencies": 25,
+      "resource_demand": {
+        "medical_kits": 40,
+        "food_packets": 400,
+        "water_packets": 600
+      }
+    },
+    "Zone B": {
+      "name": "Zone B",
+      "lat": 13.0720,
+      "lon": 80.2500,
+      "water_level": 3.1,
+      "people_affected": 320,
+      "people_trapped": 40,
+      "infrastructure_damage": 0.70,
+      "accessibility": 0.35,
+      "medical_emergencies": 12,
+      "resource_demand": {
+        "medical_kits": 25,
+        "food_packets": 250,
+        "water_packets": 350
+      }
+    },
+    "Zone C": {
+      "name": "Zone C",
+      "lat": 13.0600,
+      "lon": 80.2800,
+      "water_level": 2.0,
+      "people_affected": 180,
+      "people_trapped": 15,
+      "infrastructure_damage": 0.50,
+      "accessibility": 0.60,
+      "medical_emergencies": 5,
+      "resource_demand": {
+        "medical_kits": 15,
+        "food_packets": 150,
+        "water_packets": 200
+      }
+    },
+    "Zone D": {
+      "name": "Zone D",
+      "lat": 13.0450,
+      "lon": 80.2400,
+      "water_level": 1.2,
+      "people_affected": 80,
+      "people_trapped": 0,
+      "infrastructure_damage": 0.30,
+      "accessibility": 0.80,
+      "medical_emergencies": 1,
+      "resource_demand": {
+        "medical_kits": 8,
+        "food_packets": 70,
+        "water_packets": 100
+      }
+    },
+    "Zone E": {
+      "name": "Zone E",
+      "lat": 13.0300,
+      "lon": 80.2600,
+      "water_level": 0.5,
+      "people_affected": 30,
+      "people_trapped": 0,
+      "infrastructure_damage": 0.15,
+      "accessibility": 0.95,
+      "medical_emergencies": 0,
+      "resource_demand": {
+        "medical_kits": 3,
+        "food_packets": 30,
+        "water_packets": 50
+      }
+    }
+  },
+  "depots": {
+    "Depot 1": {
+      "name": "Central Relief Depot",
+      "lat": 13.0900,
+      "lon": 80.2800,
+      "available_resources": {
+        "medical_kits": 100,
+        "food_packets": 1000,
+        "water_packets": 1500
+      }
+    }
+  },
+  "rescue_teams": {
+    "Team 1": {
+      "id": "Team 1",
+      "name": "Alpha Response Unit",
+      "current_location": "Depot 1",
+      "capacity_people": 100,
+      "status": "available"
+    },
+    "Team 2": {
+      "id": "Team 2",
+      "name": "Bravo Response Unit",
+      "current_location": "Depot 1",
+      "capacity_people": 100,
+      "status": "available"
+    },
+    "Team 3": {
+      "id": "Team 3",
+      "name": "Charlie Response Unit",
+      "current_location": "Depot 1",
+      "capacity_people": 100,
+      "status": "available"
+    }
+  },
+  "road_network": {
+    "nodes": {
+      "Depot 1": [13.0900, 80.2800],
+      "Junction 1": [13.0800, 80.2750],
+      "Junction 2": [13.0650, 80.2600],
+      "Junction 3": [13.0500, 80.2500],
+      "Zone A": [13.0850, 80.2650],
+      "Zone B": [13.0720, 80.2500],
+      "Zone C": [13.0600, 80.2800],
+      "Zone D": [13.0450, 80.2400],
+      "Zone E": [13.0300, 80.2600]
+    },
+    "edges": [
+      {"from": "Depot 1", "to": "Junction 1", "distance": 2.2, "blocked": false},
+      {"from": "Depot 1", "to": "Zone A", "distance": 3.0, "blocked": false},
+      {"from": "Junction 1", "to": "Zone A", "distance": 1.5, "blocked": false},
+      {"from": "Junction 1", "to": "Zone C", "distance": 2.8, "blocked": false},
+      {"from": "Junction 1", "to": "Junction 2", "distance": 2.5, "blocked": false},
+      {"from": "Junction 2", "to": "Zone B", "distance": 1.8, "blocked": false},
+      {"from": "Junction 2", "to": "Zone C", "distance": 2.0, "blocked": false},
+      {"from": "Junction 2", "to": "Junction 3", "distance": 2.2, "blocked": false},
+      {"from": "Junction 3", "to": "Zone D", "distance": 1.6, "blocked": false},
+      {"from": "Junction 3", "to": "Zone E", "distance": 2.7, "blocked": false},
+      {"from": "Zone D", "to": "Zone E", "distance": 2.5, "blocked": false},
+      {"from": "Zone B", "to": "Zone D", "distance": 3.2, "blocked": false}
+    ]
+  }
+}

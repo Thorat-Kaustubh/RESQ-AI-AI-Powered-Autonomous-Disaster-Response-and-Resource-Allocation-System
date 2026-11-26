@@ -1,0 +1,16 @@
+streamlit
+numpy
+pandas
+plotly
+networkx
+scikit-fuzzy
+scipy
+folium
+streamlit-folium
+deap
+pytest
+panel
+holoviews
+geoviews
+datashader
+hvplot

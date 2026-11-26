@@ -1,0 +1,24 @@
+{
+  "system_name": "RESQ AI",
+  "version": "1.0.0",
+  "priority_categories": {
+    "Low": {"min": 0, "max": 25, "color": "#28a745"},
+    "Moderate": {"min": 26, "max": 50, "color": "#ffc107"},
+    "High": {"min": 51, "max": 75, "color": "#fd7e14"},
+    "Critical": {"min": 76, "max": 100, "color": "#dc3545"}
+  },
+  "expert_rules_thresholds": {
+    "water_level_critical": 3.0,
+    "people_trapped_critical": 20,
+    "infrastructure_damage_warning": 0.6,
+    "accessibility_poor_warning": 0.4,
+    "medical_emergency_warning": 10
+  },
+  "genetic_algorithm_defaults": {
+    "population_size": 30,
+    "generations": 40,
+    "crossover_rate": 0.8,
+    "mutation_rate": 0.15,
+    "elitism_count": 2
+  }
+}
